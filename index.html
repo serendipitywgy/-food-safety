@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#163e34">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
+  <title>食品安全刷题</title>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">企业食品安全管理人员考核</p>
+      <h1>食品安全刷题</h1>
+      <p id="status" role="status">正在读取题库…</p>
+    </header>
+    <section id="home" hidden>
+      <div class="filters">
+        <label>题库<select id="group"><option value="">全部题库</option></select></label>
+        <label>章节<select id="chapter"></select></label>
+        <label>岗位<select id="role">
+          <option value="">不限岗位</option><option>主要负责人</option>
+          <option>食品安全总监</option><option>食品安全员</option>
+        </select></label>
+        <label>生产第五章品种<select id="product"></select></label>
+      </div>
+      <p class="hint">筛选品种时，公共部分和生产前四章仍会保留。筛选岗位时，未标明岗位的题仍会保留。</p>
+      <p id="count" aria-live="polite"></p>
+      <div class="actions">
+        <button id="practice">章节练习</button>
+        <button id="exam" class="secondary">随机模拟（最多 20 题）</button>
+        <button id="review" class="secondary">错题重刷</button>
+      </div>
+    </section>
+    <section id="quiz" hidden>
+      <button id="back" class="secondary">返回选题</button>
+      <p id="progress" class="eyebrow"></p>
+      <h2 id="question" tabindex="-1"></h2>
+      <form id="answer-form">
+        <fieldset id="options"><legend class="sr-only">请选择答案</legend></fieldset>
+        <button id="submit" type="submit">提交答案</button>
+      </form>
+      <div id="feedback" class="feedback" tabindex="-1" hidden></div>
+      <button id="next" hidden>下一题</button>
+    </section>
+    <section id="result" hidden>
+      <h2 id="score" tabindex="-1"></h2>
+      <div id="mistakes"></div>
+      <button id="again">返回选题</button>
+    </section>
+  </main>
+</body>
+</html>

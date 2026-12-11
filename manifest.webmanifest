@@ -1,0 +1,10 @@
+{
+  "name": "食品安全刷题",
+  "short_name": "食品安全刷题",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf3ef",
+  "theme_color": "#163e34",
+  "lang": "zh-CN"
+}
